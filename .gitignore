@@ -1,5 +1,0 @@
-conda_env/
-__pycache__/
-*.pyc
-*.pt
-data/*.npy
