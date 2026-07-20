@@ -1,0 +1,5 @@
+sign_m,sign_y,exact_true_rank0,true_or_complement_rank0,median_true_or_complement_rank,mean_confidence
+1.0,1.0,0,0,78.0,0.07324623952045783
+-1.0,1.0,0,0,78.0,0.07324623952018072
+-1.0,-1.0,0,0,33.0,0.06483028800032997
+1.0,-1.0,0,0,33.0,0.06483028800015234
